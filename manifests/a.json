@@ -1,0 +1,14 @@
+[
+  {
+    "title": "1. A Pragmatic Philosophy",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. A Pragmatic Approach",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. The Basic Tools",
+    "file": "chapters/ch-03.md"
+  }
+]

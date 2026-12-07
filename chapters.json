@@ -1,0 +1,38 @@
+[
+  {
+    "title": "1. A Pragmatic Philosophy",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. A Pragmatic Approach",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. The Basic Tools",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Pragmatic Paranoia",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. Bend, or Break",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. Concurrency",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. While You Are Coding",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Before the Project",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Pragmatic Projects",
+    "file": "chapters/ch-09.md"
+  }
+]
